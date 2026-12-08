@@ -16,10 +16,10 @@ against the level its results so far point to.
   evaluation: man 100, king 150, advance / centre / back-rank terms, and a
   trade term that rewards trading when ahead.
 - Negamax alpha-beta with a transposition table (mate scores adjusted by
-  ply, so a stored mate means the same at any depth), killer moves, and
-  move ordering (table move, captures by count, killers), and quiescence
-  through every forced capture.
-- Iterative deepening to a fixed node budget per move (8,000 nodes): never a
+  ply, so a stored mate means the same at any depth), killer moves, history
+  heuristic, late-move reductions, and move ordering (table move, captures
+  by count, killers, history), and quiescence through every forced capture.
+- Iterative deepening to a fixed node budget per move (10,000 nodes): never a
   clock, no unseeded randomness, so a replay plays the same moves.
 - One legal move is played at once; the engine never resigns.
 
